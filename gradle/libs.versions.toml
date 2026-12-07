@@ -6,9 +6,9 @@ compile-minor = "2"
 ndk = "30.0.16248370"
 
 agp = "9.5.3"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 ktor = "3.6.2"
-compose = "1.13.0-rc01"
+compose = "1.13.0"
 
 [plugins]
 kgp = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
